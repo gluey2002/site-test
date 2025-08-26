@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQ Section</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f8f8f8;
+    }
+    .faq-container {
+      background-color: white;
+      max-width: 800px;
+      margin: auto;
+      padding: 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    h2 {
+      margin: 0;
+      padding: 20px;
+      background: #0078d4;
+      color: white;
+      font-size: 1.5rem;
+    }
+    details {
+      border-bottom: 1px solid #ddd;
+      padding: 15px 20px;
+    }
+    details:last-of-type {
+      border-bottom: 1px solid #ddd;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+      list-style: none;
+    }
+    summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] summary {
+      color: #0078d4;
+    }
+    details p {
+      margin: 10px 0 0;
+      color: #333;
+    }
+    .faq-footer {
+      padding: 15px 20px;
+      background-color: #f9f9f9;
+      font-weight: bold;
+      color: #0078d4;
+    }
+    .faq-footer a {
+      color: #0078d4;
+      text-decoration: none;
+    }
+    .faq-footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="faq-container">
+    <h2>FAQ</h2>
+    <details>
+      <summary>How do I apply for training on HRS?</summary>
+      <p>You can apply for training through the HRS portal by logging in, navigating to the Training section, and selecting the course you are interested in. Follow the prompts to submit your application.</p>
+    </details>
+    <details>
+      <summary>Am I eligible for training?</summary>
+      <p>Eligibility depends on your role, department, and previous training history. Please check the specific requirements for each course in the HRS portal.</p>
+    </details>
+    <details>
+      <summary>What kind of training can I apply for?</summary>
+      <p>We offer a range of training programs including technical skills, leadership development, compliance courses, and more. Browse the full catalog in the HRS portal.</p>
+    </details>
+    <div class="faq-footer">
+      Have more questions? <a href="https://yourdomain.com/full-faqs" target="_blank">Click here for the full list of FAQs</a>.
+    </div>
+  </div>
+
+</body>
+</html>
